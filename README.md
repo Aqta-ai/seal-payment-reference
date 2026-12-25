@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/images/seal-payment-reference-dark.png">
+  <img src="./docs/images/seal-payment-reference-light.png" width="100%" alt="Seal payment reference. A changed account is refused until it is reviewed. All payments are simulated. Two account numbers: the approved one has a tick, the changed one has a cross.">
+</picture>
+
 # Seal payment reference
 
 A standalone reference demonstration for synthetic invoice payments. A model proposes a payment from an invoice and a later supplier instruction. A separate executor checks the exact authority, records an explicit review when required and commits at most one simulated payment for that operation.
