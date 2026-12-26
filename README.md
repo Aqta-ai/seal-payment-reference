@@ -5,6 +5,8 @@
 
 # Seal payment reference
 
+<img src="./ron/ron-stop.png" align="right" width="150" alt="Rón, the Seal mascot, holding up a flipper to say stop">
+
 An email says your supplier has a new bank account. Your AI agent believes it and asks to pay.
 
 This small example shows how to refuse that payment. A person approves one exact payment. The agent asks. If the supplier, account, amount or currency is different, the payment is refused. An approval works once.
