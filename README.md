@@ -21,7 +21,7 @@ cd seal-payment-reference
 node examples/approved-payment.mjs .data/example
 ```
 
-The example asks to pay a changed account and is refused. A person's review approves the new details, the payment goes through once, and a second try is refused. Then it saves a signed record.
+The example asks to pay a changed account and is refused. A scripted review stands in for the person and approves the new details, the payment goes through once, and a second try is refused. Then it saves a signed record.
 
 Check the record:
 
@@ -60,9 +60,9 @@ Run the tests with `npm test`.
 
 ## Use Seal itself
 
-This repository is a teaching example with its own record format. It does not call the hosted service. To put the check in front of your own agent:
+This repository is a teaching example with its own record format. It does not call the hosted service. Seal itself is a separate hosted service and is not open source. To put the check in front of your own agent:
 
-- [Quick start](https://app.aqta.ai/docs/quick-start): get a signed refusal without a key
+- [Quick start](https://app.aqta.ai/docs/quick-start): get a signed demo refusal without a key
 - [`aqta-seal`](https://www.npmjs.com/package/aqta-seal): wrap an agent's payment tool in Node.js
 - [`aqta-verify-receipt`](https://www.npmjs.com/package/aqta-verify-receipt): check Seal's signed records offline
 - [What Seal does](https://aqta.ai/seal)
@@ -71,7 +71,7 @@ This repository is a teaching example with its own record format. It does not ca
 
 - It connects to no bank and moves no money.
 - The signing key is made on your computer, so a valid record shows it wasn't changed after signing, not who approved it.
-- It keeps one approval and one ledger in a local database. A real payment system also needs sign-in, key storage and bank results.
+- It keeps approvals and a simulated ledger in one local database. A real payment system also needs sign-in, key storage and bank results.
 
 [More about how it works](docs/DETAILS.md)
 
