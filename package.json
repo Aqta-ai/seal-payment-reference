@@ -1,6 +1,7 @@
 {
-  "name": "the-250k-test",
-  "version": "0.1.0",
+  "name": "seal-payment-reference",
+  "version": "0.2.0",
+  "description": "A runnable example: an AI agent asks to pay a changed bank account and is refused.",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,5 +11,10 @@
   "engines": {
     "node": ">=24"
   },
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "homepage": "https://aqta.ai/seal",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aqta-ai/seal-payment-reference.git"
+  }
 }
