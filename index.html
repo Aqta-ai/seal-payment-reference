@@ -23,7 +23,7 @@
     <a href="/?view=privacy" data-nav="privacy"><span class="nav-label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 5 6.5v5.5c0 4 3 7.3 7 8.5 4-1.2 7-4.5 7-8.5V6.5z"/><path d="m9.2 12 2 2 3.8-3.8"/></svg>Privacy and security</span></a>
     <a href="/?view=teams" data-nav="teams" class="nav-teams"><span class="nav-label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19.5c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5"/><path d="M15.5 5.8a3 3 0 0 1 0 5.4M17.5 14.4c1.8.8 3 2.6 3 4.6"/></svg>Seal for your team</span></a>
   </nav>
-  <div class="side-cta"><img src="/ron/ron-wave.png" alt="Rón, the Seal mascot, waving" width="480" height="255" loading="lazy"><p>Use Seal on your own agent.</p><a href="https://app.aqta.ai/try" rel="noopener">Request sandbox access</a></div>
+  <div class="side-cta"><img src="/ron/ron-wave.png" alt="Rón, the Seal mascot, waving" width="400" height="394" loading="lazy"><p>Use Seal on your own agent.</p><a href="https://app.aqta.ai/try" rel="noopener">Request sandbox access</a></div>
 </aside>
 <div class="app-shell">
   <header class="topbar"><span id="page-title" class="page-title">Overview</span><div class="topbar-right"><a class="primary small" href="/?view=run">New payment run</a><span id="model-pill" class="model-pill"><i aria-hidden="true"></i><span>Checking model…</span></span><span class="simulation">Synthetic payments. No real funds.</span></div></header>
@@ -35,7 +35,7 @@
         <div class="kpi"><span class="kpi-head"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m9 9 6 6M15 9l-6 6"/></svg>Refused attempts</span><strong id="kpi-refused">0</strong><small>Payments the approval did not cover</small></div>
         <div class="kpi"><span class="kpi-head"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10.5 8.8v6.4l5-3.2z"/></svg>Agent runs</span><strong id="kpi-runs">0</strong><small>Invoices the agent handled</small></div>
       </div>
-      <a id="tour-start" class="tour-card" href="/?view=run&amp;tour=1"><img src="/ron/ron-inspect.png" alt="" width="480" height="255"><span><strong>Take the walkthrough</strong><small>Follow one invoice from a changed account to approval, payment and proof.</small></span></a>
+      <a id="tour-start" class="tour-card" href="/?view=run&amp;tour=1"><img src="/ron/ron-inspect.png" alt="" width="359" height="279"><span><strong>Take the walkthrough</strong><small>Follow one invoice from a changed account to approval, payment and proof.</small></span></a>
       <div class="charts">
         <section class="panel chart-panel" aria-labelledby="chart-outcomes-title"><h2 id="chart-outcomes-title">What happened to each payment</h2><p class="chart-sub">Every run in this workspace, by outcome</p><div id="chart-outcomes" class="chart"></div><details class="chart-table"><summary>Show as a table</summary><table id="table-outcomes"></table></details></section>
         <section class="panel chart-panel" aria-labelledby="chart-money-title"><h2 id="chart-money-title">Money moved and held back</h2><p class="chart-sub">Simulated euros: sent after approval, against payments refused or still waiting</p><div id="chart-money" class="chart"></div><details class="chart-table"><summary>Show as a table</summary><table id="table-money"></table></details></section>
@@ -68,7 +68,7 @@
       </div>
     </section>
     <section id="view-teams" class="view" hidden>
-      <div class="teams-hero"><div><h2>AI acts. Keep the receipt.</h2><p>Your agents already prepare payments, refunds and record changes. Seal checks each action against what a person approved, before it runs, and keeps a signed record your customer’s reviewer can check without us.</p></div><img src="/ron/ron-phone.png" alt="" width="480" height="255"></div>
+      <div class="teams-hero"><div><h2>AI acts. Keep the receipt.</h2><p>Your agents already prepare payments, refunds and record changes. Seal checks each action against what a person approved, before it runs, and keeps a signed record your customer’s reviewer can check without us.</p></div><img src="/ron/ron-phone.png" alt="" width="367" height="267"></div>
       <ol class="offer">
         <li><span>1</span><h3>Evidence review</h3><p>Thirty minutes, free. We look at one workflow and the questions your customers already ask about it.</p></li>
         <li><span>2</span><h3>Proof of value</h3><p>Seal on a copy of one real workflow in a few working days, ending with an evidence pack your reviewer can assess.</p></li>
@@ -79,7 +79,7 @@
     </section>
     <section id="view-run" class="view" hidden>
     <div id="tour" class="tour" hidden role="region" aria-label="Walkthrough"><span id="tour-step" class="tour-step"></span><div class="tour-body"><p id="tour-text"></p><p id="tour-hint" class="tour-hint" hidden></p></div><button id="tour-next" class="tour-next" type="button" hidden>Next</button><a id="tour-link" class="tour-link" hidden></a><a id="tour-link-2" class="tour-link" hidden></a><button id="tour-end" class="text-button" type="button">End walkthrough</button></div>
-    <header class="intro"><h1>New account.<br>Old approval.</h1><p>Let the agent handle the invoice.<br>You decide the change.</p><img class="intro-mascot" src="/mascot.png" alt="Rón, the Seal mascot" width="640" height="425"></header>
+    <header class="intro"><h1>New account.<br>Old approval.</h1><p>Let the agent handle the invoice.<br>You decide the change.</p><img class="intro-mascot" src="/mascot.png" alt="Rón, the Seal mascot" width="400" height="357"></header>
     <p id="error" role="alert" hidden></p>
     <ol id="document-phases" class="document-phases" aria-label="Document workflow progress" hidden><li data-phase="documents">Documents</li><li data-phase="proposal">Proposed change</li><li data-phase="decision">Your decision</li><li data-phase="outcome">Outcome</li></ol>
     <section id="document-entry" class="document-entry" aria-labelledby="document-entry-heading" hidden>
@@ -120,7 +120,7 @@ Beneficiary account: DE00-TEST-0000-1280</p></div>
       </section>
       <section class="decision-pane" aria-labelledby="agent-heading">
         <div class="decision-top"><span class="agent-label">Agent</span><span id="provider">Checking model…</span></div>
-        <div class="agent-head"><h2 id="agent-heading" tabindex="-1">What happens next?</h2><figure class="ron-say" aria-hidden="true"><img id="ron-pose" src="/ron/ron-think.png" alt="" width="480" height="255"><figcaption id="ron-line">Will the old approval cover the new account?</figcaption></figure></div>
+        <div class="agent-head"><h2 id="agent-heading" tabindex="-1">What happens next?</h2><figure class="ron-say" aria-hidden="true"><img id="ron-pose" src="/ron/ron-think.png" alt="" width="338" height="400"><figcaption id="ron-line">Will the old approval cover the new account?</figcaption></figure></div>
         <p id="status" role="status" aria-live="polite">Connecting to the model.</p>
         <ol id="steps" class="steps" aria-label="What the agent did"></ol>
         <div id="start-controls" class="start-controls">
